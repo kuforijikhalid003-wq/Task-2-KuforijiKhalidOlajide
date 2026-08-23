@@ -40,7 +40,7 @@ The pipeline covers the full supervised learning workflow: stratified train/test
 | Fraud Recall | 0.87 | 0.78 |
 | Fraud F1-score | 0.10 | 0.83 |
 | False Positives | 1,482 | 9 |
-| False Negatives | 21 | 21 |
+| False Negatives | 12 | 21 |
 
 **Random Forest was selected as the final model.** While Logistic Regression achieved a marginally higher ROC-AUC and recall, it produced 1,482 false positives — an operationally unworkable rate for a real payment system. Random Forest's far higher precision (89% vs 5%) and F1-score (0.83 vs 0.10) make it the more deployable model, catching the large majority of fraud while keeping false alarms minimal.
 
