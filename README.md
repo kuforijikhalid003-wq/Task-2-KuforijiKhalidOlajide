@@ -66,4 +66,4 @@ pip install pandas numpy scikit-learn imbalanced-learn
 ## Author
 
 Khalid — Data Science Intern, DecodeLabs (Batch 2026)
-[GitHub](https://github.com/kuforijikhalid8-svg)
+[GitHub](https://github.com/kuforijikhalid003-wq)
